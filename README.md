@@ -1,43 +1,54 @@
-# Getting Started with Create React App
+# ChatGPT-like React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Ce projet est une application web de chat inspirée de l'interface de ChatGPT (https://chatgpt.com/), réalisée avec React et TypeScript.
 
-## Available Scripts
+## Fonctionnalités principales
 
-In the project directory, you can run:
+- Interface moderne et responsive (sidebar, chat, input sticky)
+- Mode sombre/clair (toggle en sidebar)
+- Conversations multiples (création, sélection)
+- Affichage des messages utilisateur/bot dans des bulles
+- Icônes personnalisées (SVG) pour le menu
+- Expérience mobile/tablette fidèle à ChatGPT web (sidebar masquée, menu burger)
 
-### `npm start`
+## Démarrage rapide
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+1. **Installer les dépendances**
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+```bash
+npm install
+```
 
-### `npm test`
+2. **Lancer le serveur de développement**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm start
+```
 
-### `npm run build`
+3. Ouvrir [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Structure du projet
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- `src/App.tsx` : Composant principal, logique du chat et de la sidebar
+- `src/components/GptIcons.tsx` : Icônes SVG (logo, plus, search, etc.)
+- `src/components/ChatMessage.tsx` : (optionnel) composant message individuel
+- `src/App.css` : Styles principaux, responsive, dark/light
+- `src/index.tsx` : Point d'entrée React
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Personnalisation
 
-### `npm run eject`
+- Modifiez les conversations et messages initiaux dans `App.tsx`.
+- Ajoutez des fonctionnalités (API, authentification, etc.) selon vos besoins.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Démo
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- L'interface s'adapte automatiquement à la taille de l'écran.
+- Le menu burger permet d'afficher/masquer la sidebar sur mobile/tablette.
+- Le thème est mémorisé dans le localStorage.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Licence
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Projet open-source à but pédagogique. Vous pouvez l'utiliser, le modifier et le partager librement.
 
 ## Learn More
 
